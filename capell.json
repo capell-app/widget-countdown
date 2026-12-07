@@ -46,6 +46,9 @@
             "class": "Capell\\WidgetCountdown\\WidgetCountdownContribution"
         }
     ],
+    "uninstall": {
+        "dataBehaviour": "keeps"
+    },
     "database": {
         "migrations": false,
         "settings": false,
