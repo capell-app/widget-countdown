@@ -2,7 +2,7 @@
     "name": "capell-app/widget-countdown",
     "description": "Countdown widget for Capell pages ticking down to an event time in the time zone you choose, then showing your own message at zero. Needs Layout Builder.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "require": {
         "php": "^8.4",
         "capell-app/admin": "^1.0",
